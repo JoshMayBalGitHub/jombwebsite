@@ -18,6 +18,8 @@ My birthday~! 🎂🎉🎊🎁🍰🎈👑 (September 07)!
 
 ## 2.6.8 November 25, 2026 — ???
 
+— november devlog release in December 07! so basically another delay but trust me, december will be packed!
+
 — added three ideas: marella s4 idea, von mayer new characters and example videogame dialogue options
 
 ## 2.6.7 November 02, 2026 — November 24, 2026
