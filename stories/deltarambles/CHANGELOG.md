@@ -2,6 +2,8 @@
 
 ## 2.6.x June 22, 2026 — ??? "The High-Rise Buildings of Capital"
 
+Happy Christmas, New Year and Birthday to a certain December Cala (Canon, Dec. 15)!
+
 Happy Birthday to Urda (Canon Birthday, Oct. 28) and Ascilla (Nov. 01 / March 07)!
 
 Happy Halloween! (October 31 to November 02)🕯️👻🎃👻🕯️
@@ -16,7 +18,11 @@ Also Mijo's Birthday during September 07 and 11 for Princess Jomi! I'll make a c
 
 My birthday~! 🎂🎉🎊🎁🍰🎈👑 (September 07)! 
 
-## 2.6.8 November 25, 2026 — ???
+## 2.6.9 December 31, 2026 — ???
+
+— december devlog release! (recap + explanations on inactivity) | NOTE: NEW VERSION MIGHT PUBLISH WITH NEW SPINOFF
+
+## 2.6.8 November 25, 2026 — December 30, 2026
 
 — november devlog release in December 07! so basically another delay but trust me, december will be packed!
 
